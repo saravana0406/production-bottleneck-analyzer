@@ -1,4 +1,4 @@
-# 🏭 Production Bottleneck Analyzer (Gradient Boosting)
+# Production Bottleneck Analyzer (Gradient Boosting)
 
 ## Overview
 This project predicts workflow delays in software production pipelines using Gradient Boosting.
@@ -47,8 +47,8 @@ streamlit run app.py
 ---
 
 ## Output
-- ✅ Workflow Running Smoothly
-- ⚠️ Bottleneck Detected (Delay Risk HIGH)
+- Workflow Running Smoothly
+- Bottleneck Detected (Delay Risk HIGH)
 
 ---
 
